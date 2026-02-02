@@ -1,0 +1,13 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.7f2
+CRC: 3963515390
+HashAppended: 0
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: model
+      Dependencies:
+        Dependency_0: textures
+    Info_1:
+      Name: textures
+      Dependencies: {}

@@ -1,0 +1,40 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.7f2
+CRC: 2123629186
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 8e88a4e202ac7b8634b57807de2119fd
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: d135c0eb761eb8c4ba50c5d364998cdd
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 9d94dd4beb2992322a62f68d95861423
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 136
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Prefabs/Cube.prefab
+- Assets/Prefabs/Cylinder.prefab
+- Assets/Prefabs/Car.prefab
+Dependencies:
+- D:/unityProject/My project/AssetBundles/PC/textures
